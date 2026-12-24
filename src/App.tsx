@@ -452,23 +452,39 @@ const SundaySchoolApp = () => {
     }, []);
 
     // Speech voices
-    useEffect(() => {
-        if (!("speechSynthesis" in window)) return;
-        const synth = window.speechSynthesis;
-        const loadVoices = () => {
-            const all = synth.getVoices();
-            const english = all.filter((v) => v.lang.toLowerCase().startsWith("en"));
-            const list = english.length > 0 ? english : all;
-            setVoices(list);
-            setSelectedVoice((prev) => prev || list.find((v) => v.localService)?.name || list[0]?.name || "");
-        };
-        loadVoices();
-        synth.onvoiceschanged = loadVoices;
-        return () => {
-            synth.onvoiceschanged = null;
-            synth.cancel();
-        };
-    }, []);
+  useEffect(() => {
+    if (!("speechSynthesis" in window)) return;
+    const synth = window.speechSynthesis;
+    const loadVoices = () => {
+        const all = synth.getVoices();
+        const english = all.filter((v) => v.lang.toLowerCase().startsWith("en"));
+        const list = english.length > 0 ? english : all;
+
+        // Sort so Nigerian English (en-NG) appears at the very top of the dropdown
+        const sorted = [...list].sort((a, b) => {
+            const aNG = a.lang.toLowerCase() === "en-ng" ? 1 : 0;
+            const bNG = b.lang.toLowerCase() === "en-ng" ? 1 : 0;
+            return bNG - aNG;
+        });
+
+        setVoices(sorted);
+        setSelectedVoice(
+            (prev) =>
+                prev ||
+                sorted.find((v) => v.lang.toLowerCase() === "en-ng")?.name ||
+                sorted.find((v) => v.lang.toLowerCase() === "en-gb")?.name ||
+                sorted.find((v) => v.localService)?.name ||
+                sorted[0]?.name ||
+                ""
+        );
+    };
+    loadVoices();
+    synth.onvoiceschanged = loadVoices;
+    return () => {
+        synth.onvoiceschanged = null;
+        synth.cancel();
+    };
+}, []);
 
     useEffect(() => {
         void fetchLeaderboard();
@@ -1120,9 +1136,9 @@ const SundaySchoolApp = () => {
                                     />
 
                                     <div>
-                                        <h2 className="mb-3 text-sm font-bold uppercase tracking-wider text-blue-400">Text: 1 Kings 16:29-33, 22:34-38</h2>
+                                        <h2 className="mb-3 text-sm font-bold uppercase tracking-wider text-blue-400">Text: Luke 2:3–7</h2>
                                         <div className="flex flex-wrap gap-2">
-                                            {["1 Kings 16:29-33", "1 Kings 22:34-38"].map((r) => (
+                                            {["Luke 2:3-7"].map((r) => (
                                                 <VerseChip key={r} reference={r} read={stats.verses.includes(r)} onOpen={openVerse} />
                                             ))}
                                         </div>
@@ -1206,6 +1222,7 @@ const SundaySchoolApp = () => {
                                                     {open && (
                                                         <div id={`point-${idx}`} className="ssa-tab-enter px-4 pb-5 sm:px-5">
                                                             <p className="mb-4 leading-relaxed">{p.content}</p>
+                                                            
                                                             <div className="flex flex-wrap items-center gap-2">
                                                                 {p.refs.map((r) => (
                                                                     <VerseChip key={r} reference={r} read={stats.verses.includes(r)} onOpen={openVerse} />
@@ -1297,37 +1314,46 @@ const SundaySchoolApp = () => {
                         </button>
                         {open && (
                             <div id={`point-${idx}`} className="ssa-tab-enter px-4 pb-5 sm:px-5">
-                                <p className="mb-4 leading-relaxed">{p.content}</p>
-                                {p.subPoints && p.subPoints.length > 0 && (
-                                    <ul className="mb-4 space-y-3.5 pl-1">
-                                        {p.subPoints.map((sub, sIdx) => {
-                                            const colonIdx = sub.indexOf(":");
-                                            const lead = colonIdx !== -1 ? sub.slice(0, colonIdx + 1) : "";
-                                            const body = colonIdx !== -1 ? sub.slice(colonIdx + 1) : sub;
-                                            const pointRefs = getRefsForSubPoint(sub);
+                              <p className="mb-4 leading-relaxed">{p.content}</p>
 
-                                            return (
-                                                <li key={sIdx} className="space-y-2 leading-relaxed opacity-95">
-                                                    <div>
-                                                        {lead && (
-                                                            <strong className={`font-bold ${darkMode ? "text-blue-300" : "text-blue-700"}`}>
-                                                                {lead}
-                                                            </strong>
-                                                        )}
-                                                        {body}
-                                                    </div>
-                                                    {pointRefs.length > 0 && (
-                                                        <div className="flex flex-wrap gap-2 pt-0.5">
-                                                            {pointRefs.map((r) => (
-                                                                <VerseChip key={r} reference={r} read={stats.verses.includes(r)} onOpen={openVerse} />
-                                                            ))}
-                                                        </div>
-                                                    )}
-                                                </li>
-                                            );
-                                        })}
-                                    </ul>
-                                )}
+{(!p.subPoints || p.subPoints.length === 0) && p.refs && p.refs.length > 0 && (
+    <div className="mb-4 flex flex-wrap gap-2">
+        {p.refs.map((r) => (
+            <VerseChip key={r} reference={r} read={stats.verses.includes(r)} onOpen={openVerse} />
+        ))}
+    </div>
+)}
+
+                {p.subPoints && p.subPoints.length > 0 && (
+                    <ul className="mb-4 space-y-3.5 pl-1">
+                        {p.subPoints.map((sub, sIdx) => {
+                            const colonIdx = sub.indexOf(":");
+                            const lead = colonIdx !== -1 ? sub.slice(0, colonIdx + 1) : "";
+                            const body = colonIdx !== -1 ? sub.slice(colonIdx + 1) : sub;
+                            const pointRefs = getRefsForSubPoint(sub);
+
+                            return (
+                                <li key={sIdx} className="space-y-2 leading-relaxed opacity-95">
+                                    <div>
+                                        {lead && (
+                                            <strong className={`font-bold ${darkMode ? "text-blue-300" : "text-blue-700"}`}>
+                                                {lead}
+                                            </strong>
+                                        )}
+                                        {body}
+                                    </div>
+                                    {pointRefs.length > 0 && (
+                                        <div className="flex flex-wrap gap-2 pt-0.5">
+                                            {pointRefs.map((r) => (
+                                                <VerseChip key={r} reference={r} read={stats.verses.includes(r)} onOpen={openVerse} />
+                                            ))}
+                                        </div>
+                                    )}
+                                </li>
+                            );
+                        })}
+                    </ul>
+                )}
                                 <div className="flex justify-end">
                                     <button
                                         type="button"
@@ -1376,16 +1402,36 @@ const SundaySchoolApp = () => {
                                         <h3 className="mb-3 text-sm font-bold uppercase tracking-wider text-blue-400">Three things to take home</h3>
                                         <div className="grid gap-3 sm:grid-cols-3">
                                             {[
-                                                ["Seek counsel", "Ask God and investigate before you commit."],
-                                                ["Guard your yoke", "Do not covenant with unbelievers."],
-                                                ["Respect time", "Patience exposes deception."],
-                                            ].map(([t, d], i) => (
-                                                <div key={t} className={`ssa-lift rounded-2xl border p-4 ${subtle}`}>
-                                                    <span className="mb-2 flex h-7 w-7 items-center justify-center rounded-lg bg-blue-500/20 text-xs font-black text-blue-400">{i + 1}</span>
-                                                    <p className="font-bold">{t}</p>
-                                                    <p className="mt-1 text-sm opacity-75">{d}</p>
+                                                {
+                                                    title: "Return to the root",
+                                                    desc: "Christ is the only way back to God—come to Him with your family.",
+                                                    ref: "John 14:6",
+                                                },
+                                                {
+                                                    title: "Expect God's will",
+                                                    desc: "His coming is about salvation—seek His purpose above everything else.",
+                                                    ref: "John 3:17",
+                                                },
+                                                {
+                                                    title: "Make room for Him",
+                                                    desc: "Don't leave Him in the manger—give Jesus a real place in your heart.",
+                                                    ref: "Luke 2:7",
+                                                },
+                                            ].map((item, i) => (
+                                                <div key={item.title} className={`ssa-lift rounded-2xl border p-4 ${subtle}`}>
+                                                    <span className="mb-2 flex h-7 w-7 items-center justify-center rounded-lg bg-blue-500/20 text-xs font-black text-blue-400">
+                                                        {i + 1}
+                                                    </span>
+                                                    <p className="font-bold">{item.title}</p>
+                                                    {item.ref && (
+                                                        <div className="my-1.5">
+                                                            <VerseChip reference={item.ref} read={stats.verses.includes(item.ref)} onOpen={openVerse} />
+                                                        </div>
+                                                    )}
+                                                    <p className="text-sm opacity-75">{item.desc}</p>
                                                 </div>
                                             ))}
+  
                                         </div>
                                     </div>
                                 </div>

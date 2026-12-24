@@ -1,65 +1,76 @@
 import type { LessonContent, QuizQuestion } from "../appTypes";
 
 export const lesson: LessonContent = {
-    lessonDate: "December 20, 2026",
-    lessonTitle: "Nonchalance Towards God (Part 2)",
+    lessonDate: "December 27, 2026",
+    lessonTitle: "Change Initiated by His Coming",
 
     memoryVerse:
-        "Draw nigh to God, and He will draw nigh to you. Cleanse your hands, ye sinners; And purify your hearts, ye double minded – James 4:8",
-    memoryVerseRef: "James 4:8",
+        "For God sent not His Son into the world to condemn the world; but that the world through Him might be saved. – John 3:17",
+    memoryVerseRef: "John 3:17",
 
-    introScriptures: ["1 Kings 16:29-33", "1 Kings 22:34-38", "Ephesians 4:6", "Hebrews 12:9", "Proverbs 18:10"],
-    lessonIntroScriptures: ["1 Kings 16:29-33", "1 Kings 22:34-38", "2 Kings 10:11", "2 Kings 10:17"],
+    introScriptures: ["Luke 2:3-7", "John 3:17"],
+    lessonIntroScriptures: ["Luke 2:3-7"],
 
     introduction:
-        "Men have often deserted God only to return in their times of need for His attention. Most of these seekers have seldomly moved God to minister to them because they don't have a good track record of relationship with Him. Let us realize that God is the Father of all flesh and as natural father require relationship to work things out, so does He. Eph. 4:6, Heb. 12:9. If God gave you His name (Prov. 18:10), then he is willing to establish you but is waiting on you to motivate through a tight relationship.",
+        "Christmas is a commemoration of the birth of our Lord and Saviour, Jesus Christ. It is true in every sense that without Christ, there would be no Christmas. Many people celebrate Christmas without knowing or appropriating the purpose with the season. His coming changed the order of things in and for humanity. Is the season changing you toward God? If not, then your celebration lacks its true meaning.",
 
-    aims: "To draw the individual attention to God Almighty.",
+    aims: "To reveal the transformational intent of His coming.",
     objectives:
-        "That the believer may receive God's attention, support and blessings.",
+        "That believers may have a true celebration of the Changer and experience personal transformation.",
 
     lessonIntro:
-        "King Ahab paid no attention to God in his entire life; rather he lived a life of ungodly pursuit of selfish ambition. Consequently he lost his life and lineage to God's anger. Let us turn from Ahab’s ways and that he imbibed from Jeroboam and save our lives. God is not interested in the sacrifice of evil wealth but your obedient relationship. Last week we looked at the reason and acts of the nonchalant but today we will study the recompense of the nonchalant.",
+        "Joseph and Mary were required to travel to their ancestral hometown for a census, and there Mary gave birth to our Lord and Saviour, Jesus Christ. Though they were denied standard accommodation, this humble occasion orchestrated a divine announcement and great excitement. It also initiated a positive change in both people and places. Let us examine how the season we celebrate affected people in the past and how it can transform your life today.",
 
     lessonPoints: [
         {
-            title: "The Recompense of the Nonchalant",
+            title: "RETURN TO THE ROOT: VS 4",
             content:
-                "Ahab paid no attention to God and pursued selfish ambition, resulting in severe recompense that affected his life, his lineage, and his heritage.",
-            refs: [
-                "1 Kings 22:34",
-                "1 Kings 22:37",
-                "1 Kings 21:19",
-                "1 Kings 22:34-35",
-                "1 Kings 22:20",
-                "1 Kings 22:21",
-                "2 Kings 10:11",
-                "2 Kings 10:17",
-                "Proverbs 15:27",
-                "Hosea 4:6",
-            ],
-            subPoints: [
-                "1. Untimely Death: Ahab died before his time as a recompense of his carelessness towards God. This is the fate that awaits other nonchalant. (1 Kings 22:34, 37; 1 Kings 21:19)",
-                "2. Slow and Painful Death: An unintentional and indirectional arrow was fired into the air and struck the nonchalant Ahab. God allowed him to experience a slow and painful death even as He (God) watched Ahab opposing Him. (1 Kings 22:34-35)",
-                "3. Helplessness: Those who are careless about God can't be cared for by others. Ahab died helplessly because it so happened that he was stricken as such that no man could help him. (1 Kings 22:20)",
-                "4. Generational Destruction: The whole of Ahab’s generation were destroyed because of his carelessness towards God. Many families are faced with judgement of extinction except they repent and turn to God. (1 Kings 22:21; 2 Kings 10:11, 17; Prov. 15:27)",
-                "5. Loss of Opportunity: In those days, most of the power thrones were hereditary. The posterity of Ahab would have continued on the throne as kings but they lost it because of his nonchalance towards God. (Hosea 4:6)",
-            ],
+                "Christ did not come until Joseph and Mary returned to Bethlehem which is their root as the scriptures had said - Micah 5: 2. His coming changed their location. Where are you today as we celebrates Christmas; in Christ or in the World? Jesus Christ is the root in God and your coming to him will produce a change in you as required in this season. John 14: 6. Return not only yourself but also your family and sundry.",
+            refs: ["Luke 2:4", "Micah 5:2", "John 14:6"],
+            subPoints: [],
+        },
+        {
+            title: "CHANGE OF STATUS: VS 5",
+            content:
+                "Joseph and Mary were single individuals but for Christmas to come, their statuses were changed to double. Have you noticed any positive change in you for the sake of this season because the coming of Christ changes things? Turn from what you been toward God.",
+            refs: ["Luke 2:5"],
+            subPoints: [],
+        },
+        {
+            title: "EXPECTATION: VS 5",
+            content:
+                "These people expected Jesus, the Will of God. Amidst your expectations in this season, the only thing that will please God is your expectation of His Will. As you expect His Will all other of your expectations will come through.",
+            refs: ["Luke 2:5"],
+            subPoints: [],
+        },
+        {
+            title: "TIME FOR MANIFESTATION: VS 6 - 7",
+            content:
+                "At that time Christ was born and manifested. It is your responsibility to reveal Him to men in this season and beyond.",
+            refs: ["Luke 2:6-7"],
+            subPoints: [],
+        },
+        {
+            title: "MANGER OR ROOM: VS 7",
+            content:
+                "The choice of where to place Christ is entirely yours especially now as we reflect his first coming. The people had no room for him and so he was left in a manger. Are you also leaving Him in a manger or you've made Him a room? The Room you make for him will change you for better - Matt 11:28. Don't keep Jesus on hold but receive him as we reflect his birth in celebration.",
+            refs: ["Luke 2:7", "Matthew 11:28"],
+            subPoints: [],
         },
     ],
 
     conclusion:
-        "Let us relate with God as children with their father and He will abundantly pardon, bless and establish us for His name's sake. 2 Chron. 15:15",
-    conclusionScriptures: ["2 Chronicles 15:15", "1 Corinthians 10:12"],
+        "His coming has changed a lot of people and places and you are next in his desire. Remember that He is the reason for the season; therefore fulfill the purpose.",
+    conclusionScriptures: ["John 3:17", "Matthew 11:28"],
 
     application:
-        "Stay alert to friendships and alliances that weaken your spiritual focus, test all teachings and advice with Scripture, avoid gossip, rebellion, or slander within the church, pray for wisdom and boldness, and guard your walk with God against negative influences.",
+        "Reflect on whether Christmas is drawing you closer to God. Return to Christ as your root along with your family, align your expectations with God's will, intentionally reveal Him to others, and make full room for Him in your heart rather than keeping Him on hold.",
 
     prayerPoints: [
-        "Lord, forgive me for every way I have backslidden or become spiritually passive. Restore my hunger and passion for You.",
-        "Deliver me from treating sin lightly. Give me a tender heart that loves righteousness and trembles at Your Word.",
-        "Holy Spirit, disconnect me from every person, habit, or system drawing me away from God’s presence and purpose.",
-        "Father, help me to walk in alignment with Your will. Let my choices, relationships, and desires reflect Your Lordship over my life.",
+        "Lord, draw me and my family back to You as our true root. Let this season produce genuine spiritual transformation in our lives.",
+        "Father, turn my heart away from my past and toward You. Let the coming of Christ bring a positive change of status in every area of my life.",
+        "Holy Spirit, align my expectations with the Will of God. Help me to desire Your purpose above everything else in this season.",
+        "Lord Jesus, I make full room for You in my heart. I refuse to keep You on hold—empower me to reveal You to others in this season and beyond.",
     ],
 };
 
@@ -67,112 +78,102 @@ export const lesson: LessonContent = {
 // options every time the quiz starts, so learners can't just tap the first one.
 export const quizQuestions: QuizQuestion[] = [
     {
-        q: "Who was King Ahab?",
+        q: "According to the memory verse (John 3:17), why did God send His Son into the world?",
         a: [
-            "An evil king of Israel who provoked God more than others",
-            "A righteous king of Judah",
-            "A prophet of Israel",
-            "A Babylonian priest",
+            "That the world through Him might be saved",
+            "To condemn the world for its sins",
+            "To establish an earthly political kingdom",
+            "To abolish the census in Judea",
         ],
         correct: 0,
-        why: "Ahab lived in rebellion and ungodly pursuit of selfish ambition, provoking God and losing both his life and lineage.",
+        why: "John 3:17 states that God sent not His Son into the world to condemn the world, but that the world through Him might be saved.",
     },
     {
-        q: "Who did Ahab marry, leading him away from God?",
-        a: ["Jezebel", "Deborah", "Ruth", "Esther"],
+        q: "Which scripture is the main text for this lesson?",
+        a: ["Luke 2:3-7", "Matthew 1:18-25", "John 1:1-5", "Isaiah 9:6-7"],
         correct: 0,
-        why: "Ahab's marriage and alliance with Jezebel drew him into idolatry and away from God.",
+        why: "The lesson focuses on Luke 2:3–7, detailing Joseph and Mary's journey to Bethlehem and the birth of Jesus.",
     },
     {
-        q: "Which false god did Ahab promote in Israel?",
-        a: ["Baal", "Dagon", "Molech", "Ashtoreth"],
-        correct: 0,
-        why: "Ahab promoted Baal worship in Israel, turning the nation away from the living God.",
-    },
-    {
-        q: "How did Ahab treat God’s prophets?",
+        q: "Why did Joseph and Mary travel to Bethlehem?",
         a: [
-            "He despised and opposed them",
-            "He supported them",
-            "He ignored them",
-            "He repented before them",
+            "They were required to go to their ancestral hometown for a census",
+            "They were fleeing a famine in Nazareth",
+            "They went to attend the Feast of Tabernacles",
+            "They were visiting relatives for a wedding",
         ],
         correct: 0,
-        why: "Ahab opposed and despised God's prophets and warnings, leading to his downfall.",
+        why: "Joseph and Mary returned to Bethlehem, their ancestral root, as required for the census and in fulfillment of Micah 5:2.",
     },
     {
-        q: "According to the lesson, what warning does Ahab’s life give believers?",
-        a: [
-            "To avoid spiritual carelessness and compromise",
-            "To avoid joining the army",
-            "To stop building altars",
-            "To reject wealth and prosperity",
-        ],
+        q: "Which Old Testament prophecy foretold Bethlehem as the birthplace of Christ?",
+        a: ["Micah 5:2", "Psalm 23:1", "Malachi 4:5", "Ezekiel 37:1"],
         correct: 0,
-        why: "Ahab's carelessness toward God brought untimely death, generational loss, and the end of his royal line.",
+        why: "Micah 5:2 foretold that Christ would come forth from Bethlehem.",
     },
     {
-        q: "What does Jezebel represent spiritually?",
-        a: [
-            "Worldly influence and idolatry",
-            "Righteous leadership",
-            "Holiness and truth",
-            "Peace and unity",
-        ],
+        q: "In point 1 ('Return to the Root'), who is described as our root in God?",
+        a: ["Jesus Christ", "Joseph", "Moses", "John the Baptist"],
         correct: 0,
-        why: "Jezebel's influence in the lesson represents ungodly pressure and idolatry that pull believers away from God.",
+        why: "Jesus Christ is our root in God (John 14:6), and coming to Him produces the change we need.",
     },
     {
-        q: "What was the end of Ahab’s life?",
+        q: "According to the lesson, what is the only expectation that truly pleases God this season?",
         a: [
-            "He died in battle as foretold by God’s prophet",
-            "He was taken to heaven",
-            "He became a priest",
-            "He repented and lived a long life",
+            "Expecting His Will",
+            "Expecting material wealth",
+            "Expecting praise from people",
+            "Expecting festive entertainment",
         ],
         correct: 0,
-        why: "As recorded in 1 Kings 22:34–38, Ahab was struck by an arrow in battle and died as foretold.",
+        why: "Amidst all our expectations, seeking and expecting God's Will pleases Him and brings our other expectations to pass.",
     },
     {
-        q: "What warning is found in 1 John 2:15-17?",
+        q: "What responsibility do believers have in 'Time for Manifestation' (Luke 2:6–7)?",
         a: [
-            "Do not love the world and its lusts",
-            "Do not love your family above God",
-            "Do not love the church excessively",
-            "Do not love doing good works",
+            "To reveal Christ to others in this season and beyond",
+            "To keep their faith private during the holidays",
+            "To focus solely on family traditions",
+            "To wait until next year to share the Gospel",
         ],
         correct: 0,
-        why: "1 John 2:15–17 warns believers not to love the world or what is in it, because the world and its desires pass away.",
+        why: "Just as Christ was born and manifested to the world at the appointed time, it is our responsibility to reveal Him to others.",
     },
     {
-        q: "What does Proverbs 3:6 urge us to do?",
+        q: "Why was Jesus laid in a manger when He was born?",
         a: [
-            "Acknowledge God in all our ways",
-            "Ignore the Lord in small matters",
-            "Follow your heart at all times",
-            "Seek wealth first",
+            "The people had no room for Him",
+            "Joseph preferred the barn to an inn",
+            "The innkeepers were away for the census",
+            "Mary requested a manger",
         ],
         correct: 0,
-        why: "Proverbs 3:6 calls us to acknowledge God in all our ways so He can direct our paths.",
+        why: "Because there was no room for Him, Jesus was placed in a manger—challenging believers today to make room for Him in their hearts.",
     },
     {
-        q: "What is the main lesson from Ahab’s story?",
+        q: "Which scripture is cited in point 5 to show that making room for Jesus changes us for the better?",
+        a: ["Matthew 11:28", "Romans 8:28", "Philippians 4:13", "Genesis 1:1"],
+        correct: 0,
+        why: "Matthew 11:28 is referenced to emphasize receiving Christ fully and finding transformation in Him.",
+    },
+    {
+        q: "What is the central conclusion of the lesson?",
         a: [
-            "Avoid idolatry and compromise with evil",
-            "Be diplomatic in all situations",
-            "Fight for your country at all costs",
-            "Only listen to popular opinions",
+            "He is the reason for the season—therefore, fulfill His purpose",
+            "Christmas is mainly about holiday rest and travel",
+            "Only historical figures were changed by His coming",
+            "Celebration matters more than personal transformation",
         ],
         correct: 0,
-        why: "Choosing an obedient relationship with God and avoiding compromise preserves life, family, and destiny.",
+        why: "His coming has changed countless people and places, and you are next in His desire—so remember He is the reason for the season and fulfill His purpose.",
     },
 ];
 
 export const quickQuestions = [
-    "Why does relationship with God matter in times of need?",
-    "What is the recompense of nonchalance toward God?",
-    "How did Ahab lose his opportunity and lineage?",
-    "How should we relate with God as our Father?",
+    "Why is Christ called our root in God?",
+    "What does 'Manger or Room' mean for believers today?",
+    "How should our expectations align with God's Will?",
+    "What is the true purpose of celebrating Christmas?",
 ];
 
 interface Topic {
@@ -182,39 +183,49 @@ interface Topic {
 
 const TOPICS: Topic[] = [
     {
-        keys: ["relationship", "father", "ephesians 4:6", "hebrews 12:9", "proverbs 18:10", "need"],
+        keys: ["root", "bethlehem", "micah 5:2", "john 14:6", "return", "location", "luke 2:4"],
         answer:
-            "God is the Father of all flesh (Eph. 4:6; Heb. 12:9), and just like an earthly father, He expects a genuine relationship rather than being called only in crisis. Walking closely with Him lets us run into His name as a strong tower (Prov. 18:10).",
+            "Christ did not come until Joseph and Mary returned to Bethlehem, their ancestral root (Micah 5:2). Spiritually, Jesus Christ is our root in God (John 14:6), and returning to Him with our families produces lasting change.",
     },
     {
-        keys: ["recompense", "untimely", "death", "painful", "helpless", "1 kings 22:34", "1 kings 22:20"],
+        keys: ["status", "single", "together", "past", "luke 2:5"],
         answer:
-            "The lesson highlights recompenses of nonchalance seen in Ahab's life: untimely death (1 Kings 22:34, 37), a slow and painful death (1 Kings 22:34–35), and helplessness when struck without remedy (1 Kings 22:20).",
+            "Joseph and Mary moved from single individuals to coming together as Christ's coming drew near. In the same way, the coming of Christ changes things and calls us to turn away from our past and toward God.",
     },
     {
-        keys: ["generational", "destruction", "lineage", "opportunity", "throne", "2 kings 10", "hosea 4:6", "proverbs 15:27"],
+        keys: ["expectation", "expect", "will", "pleases"],
         answer:
-            "Ahab's carelessness led to generational destruction of his house (2 Kings 10:11, 17; Prov. 15:27) and loss of hereditary opportunity and kingship for his posterity (Hosea 4:6).",
+            "The people expected Jesus—the Will of God. Amidst all our expectations this season, expecting God's Will is what truly pleases Him, and as we seek it, our other expectations come to pass.",
     },
     {
-        keys: ["conclusion", "pardon", "establish", "2 chronicles 15:15", "james 4:8"],
+        keys: ["manifestation", "reveal", "responsibility", "luke 2:6"],
         answer:
-            "Drawing near to God with a pure heart (James 4:8) and relating to Him as children with a Father brings pardon, blessing, and establishment for His name's sake (2 Chron. 15:15).",
+            "At the appointed time, Christ was born and manifested to the world (Luke 2:6–7). It is now every believer's responsibility to reveal Him to others in this season and beyond.",
+    },
+    {
+        keys: ["manger", "room", "heart", "hold", "matthew 11:28", "luke 2:7"],
+        answer:
+            "Because there was no room for Him, Jesus was laid in a manger (Luke 2:7). The lesson challenges us not to keep Jesus on hold, but to make full room for Him in our hearts so He can change us for the better (Matthew 11:28).",
+    },
+    {
+        keys: ["memory", "john 3:17", "purpose", "christmas", "season", "conclusion"],
+        answer:
+            "God sent His Son not to condemn the world, but to save it (John 3:17). Celebrating Christmas without appropriating the purpose with the season misses its true meaning—let Him change you and fulfill His purpose.",
     },
     {
         keys: ["pray", "prayer"],
         answer:
-            "Check the Prayer tab for four prayer points focused on repentance from spiritual passivity, treating sin seriously, disconnecting from ungodly influences, and walking in God's will.",
+            "Check the Prayer tab for four prayer points focused on returning to Christ as our root, experiencing a positive change of status, aligning expectations with God's Will, and making full room for Him.",
     },
     {
         keys: ["hello", "hi ", "blessing", "good morning", "good evening"],
         answer:
-            "Blessings! Ask me about the recompense of nonchalance toward God, Ahab's downfall, or building a father-child relationship with God.",
+            "Blessings! Ask me about returning to the root, expectations, manifestation, or making room for Christ this season.",
     },
 ];
 
 const FALLBACK =
-    "In Nonchalance Towards God (Part 2), we see that neglecting God and pursuing selfish ambition brings severe recompense, whereas relating with God as our Father brings pardon, blessing, and establishment. Try asking about the recompense of nonchalance, generational loss, or 2 Chronicles 15:15.";
+    "In Change Initiated by His Coming, we learn that Christmas is about personal transformation—returning to Christ as our root, aligning our expectations with God's Will, revealing Him to others, and making full room for Him. Try asking about 'Manger or Room', Bethlehem, or John 3:17.";
 
 /** Rule-based answer: the topic with the most keyword hits wins. */
 export function tutorReply(question: string): string {
